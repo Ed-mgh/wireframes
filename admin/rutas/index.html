@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrar Rutas - Admin Rutea Wireframe</title>
+
+    <link rel="stylesheet" href="../../assets/css/wireframe.css">
+</head>
+<body>
+    <div class="admin-layout">
+        <div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
+        <aside class="sidebar" id="sidebar">
+            <a href="../../admin/rutas/index.html" class="sidebar-brand">
+                <span class="wire-logo" aria-label="Espacio para logo">LOGO</span>
+                <span class="sidebar-brand-text"><strong>Rutea</strong><small>Panel wireframe</small></span>
+            </a>
+            <ul class="sidebar-menu sidebar-menu-principal">
+                <li><a href="../../admin/rutas/index.html" class="activo"><span class="icono"><span class="ui-icon ui-icon-route"></span></span> Rutas</a></li>
+                <li><a href="../../admin/terminales/index.html" class=""><span class="icono"><span class="ui-icon ui-icon-terminal"></span></span> Terminales</a></li>
+                <li><a href="../../admin/unidades/index.html" class=""><span class="icono"><span class="ui-icon ui-icon-bus"></span></span> Unidades</a></li>
+                <li><a href="../../admin/conductores/index.html" class=""><span class="icono"><span class="ui-icon ui-icon-user"></span></span> Conductores</a></li>
+                <div class="sidebar-separador"></div>
+                <li><a href="../../admin/comentarios/index.html" class=""><span class="icono"><span class="ui-icon ui-icon-comment"></span></span> Comentarios</a></li>
+                <li><a href="../../admin/reportes/index.html" class=""><span class="icono"><span class="ui-icon ui-icon-file"></span></span> Reportes PDF</a></li>
+                <li><a href="../../admin/usuarios/index.html" class=""><span class="icono"><span class="ui-icon ui-icon-users"></span></span> Usuarios</a></li>
+            </ul>
+            <nav class="sidebar-actions" aria-label="Acciones administrativas">
+                <a href="../../index.html"><span class="icono"><span class="ui-icon ui-icon-globe"></span></span> Ver sitio público</a>
+                <a href="../../admin/logout.html" class="sidebar-logout"><span class="icono"><span class="ui-icon ui-icon-logout"></span></span> Cerrar sesión</a>
+            </nav>
+        </aside>
+        <div class="admin-contenido">
+            <div class="admin-topbar">
+                <div class="admin-topbar-title">
+                    <button class="sidebar-toggle" onclick="toggleSidebar()" aria-label="Abrir menú"><span class="ui-icon ui-icon-menu"></span></button>
+                    <h1>Administrar Rutas</h1>
+                </div>
+                <div class="usuario-info"><span class="ui-icon ui-icon-user"></span><span>Administrador Demo</span></div>
+            </div>
+            <div class="admin-body">
+                <span class="wireframe-badge">Wireframe estático · navegación por href</span>
+
+<div class="panel">
+    <div class="panel-header">
+        <div>
+            <h2><span class="ui-icon ui-icon-route"></span> Administrar Rutas</h2>
+            <p class="panel-subtexto">Listado de ejemplo para el wireframe del módulo rutas.</p>
+        </div>
+        <a href="crear.html" class="btn btn-primario"><span class="ui-icon ui-icon-plus"></span> Nuevo registro</a>
+    </div>
+    <div class="wireframe-note">Los datos son de muestra. Las acciones solo navegan entre páginas HTML.</div>
+    <div class="campo" style="max-width:360px;"><input type="text" class="buscador-tabla" placeholder="Buscar en la tabla..."></div>
+    <div class="tabla-contenedor">
+        <table class="admin-tabla">
+            <thead><tr><th>ID</th><th>Nombre</th><th>Destino</th><th>Terminal</th><th>Horario</th><th>Tarifa</th><th>Estado</th><th>Acciones</th></tr></thead>
+            <tbody><tr><td>1</td><td>Ruta Centro - Mercado</td><td>Mercado Municipal</td><td>Terminal Centro</td><td>06:00 - 20:30</td><td>$15</td><td><span class="estado estado-activo">Activo</span></td><td><div class="acciones"><a href="editar.html" class="btn btn-secundario btn-sm"><span class="ui-icon ui-icon-edit"></span> Editar</a><a href="eliminar.html" class="btn btn-peligro btn-sm"><span class="ui-icon ui-icon-trash"></span></a></div></td></tr>
+<tr><td>2</td><td>Ruta Universidad - UT Selva</td><td>UT Selva</td><td>Terminal Norte</td><td>06:30 - 19:00</td><td>$18</td><td><span class="estado estado-activo">Activo</span></td><td><div class="acciones"><a href="editar.html" class="btn btn-secundario btn-sm"><span class="ui-icon ui-icon-edit"></span> Editar</a><a href="eliminar.html" class="btn btn-peligro btn-sm"><span class="ui-icon ui-icon-trash"></span></a></div></td></tr>
+<tr><td>3</td><td>Ruta Barrio Norte</td><td>Colonia Norte</td><td>Terminal Norte</td><td>07:00 - 18:00</td><td>$16</td><td><span class="estado estado-inactivo">Inactivo</span></td><td><div class="acciones"><a href="editar.html" class="btn btn-secundario btn-sm"><span class="ui-icon ui-icon-edit"></span> Editar</a><a href="eliminar.html" class="btn btn-peligro btn-sm"><span class="ui-icon ui-icon-trash"></span></a></div></td></tr>
+</tbody>
+        </table>
+    </div>
+</div>
+            </div>
+        </div>
+    </div>
+    <script src="../../assets/js/main.js"></script>
+</body>
+</html>

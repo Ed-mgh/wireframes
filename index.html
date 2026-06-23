@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Rutea Wireframe</title>
+
+    <link rel="stylesheet" href="assets/css/wireframe.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-contenedor">
+            <a href="index.html" class="navbar-logo">
+                <span class="wire-logo" aria-label="Espacio para logo">LOGO</span>
+                <span>Rutea</span>
+            </a>
+            <button class="navbar-toggle" onclick="toggleMenu()" aria-label="Abrir menú"><span class="ui-icon ui-icon-menu" aria-hidden="true"></span></button>
+            <ul class="navbar-menu" id="navbar-menu">
+                <li><a href="index.html" class="activo">Inicio</a></li>
+                <li><a href="public/rutas.html" class="">Rutas</a></li>
+                <li><a href="public/terminales.html" class="">Terminales</a></li>
+                <li><a href="public/comentarios.html" class="">Comentarios</a></li>
+                <li><a href="public/quienes_somos.html" class="">Quiénes somos</a></li>
+                <li><a href="public/login.html" class="btn-login ">Iniciar sesión</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main class="contenido-principal">
+
+<section class="hero">
+    <div class="hero-marca">
+        <span class="ui-icon ui-icon-bus ui-icon-xl" aria-hidden="true"></span>
+        <h1>Rutea</h1>
+    </div>
+    <p class="slogan">Encuentra tu ruta, llega más fácil</p>
+    <div class="hero-buscador">
+        <input type="text" name="buscar" placeholder="Buscar destino o terminal..." aria-label="Buscar ruta">
+        <a href="public/rutas.html" class="btn btn-primario">Buscar <span class="ui-icon ui-icon-search" aria-hidden="true"></span></a>
+    </div>
+</section>
+
+<section class="seccion">
+    <div class="contenedor">
+        <div class="seccion-titulo">
+            <h2>¿Qué es Rutea?</h2>
+            <p>Un sistema de consulta de información del transporte público colectivo en Ocosingo, Chiapas.</p>
+            <div class="linea-decorativa"></div>
+        </div>
+        <div class="features">
+            <div class="feature-card fade-in">
+                <div class="tarjeta-icono"><span class="ui-icon ui-icon-route ui-icon-lg"></span></div>
+                <h3>Consulta Rutas</h3>
+                <p>Encuentra rutas disponibles con destinos, horarios y tarifas referenciales.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="tarjeta-icono"><span class="ui-icon ui-icon-terminal ui-icon-lg"></span></div>
+                <h3>Ubica Terminales</h3>
+                <p>Localiza terminales y puntos de salida con referencias de ubicación.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="tarjeta-icono"><span class="ui-icon ui-icon-comment ui-icon-lg"></span></div>
+                <h3>Comparte tu Opinión</h3>
+                <p>Envía comentarios para mejorar la información visible del transporte.</p>
+            </div>
+        </div>
+        <div class="wireframe-note">Este inicio es un wireframe HTML puro: los botones navegan con enlaces y no hay consultas reales a base de datos.</div>
+    </div>
+</section>
+    </main>
+    <footer class="footer">
+        <div class="contenedor">
+            <p><strong>Rutea</strong> · Wireframe HTML puro del sistema de rutas y terminales.</p>
+            <p>Versión estática: sin PHP, sin base de datos y sin validaciones de formularios.</p>
+        </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

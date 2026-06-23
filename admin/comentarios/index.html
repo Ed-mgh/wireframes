@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrar Comentarios - Admin Rutea Wireframe</title>
+
+    <link rel="stylesheet" href="../../assets/css/wireframe.css">
+</head>
+<body>
+    <div class="admin-layout">
+        <div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
+        <aside class="sidebar" id="sidebar">
+            <a href="../../admin/rutas/index.html" class="sidebar-brand">
+                <span class="wire-logo" aria-label="Espacio para logo">LOGO</span>
+                <span class="sidebar-brand-text"><strong>Rutea</strong><small>Panel wireframe</small></span>
+            </a>
+            <ul class="sidebar-menu sidebar-menu-principal">
+                <li><a href="../../admin/rutas/index.html" class=""><span class="icono"><span class="ui-icon ui-icon-route"></span></span> Rutas</a></li>
+                <li><a href="../../admin/terminales/index.html" class=""><span class="icono"><span class="ui-icon ui-icon-terminal"></span></span> Terminales</a></li>
+                <li><a href="../../admin/unidades/index.html" class=""><span class="icono"><span class="ui-icon ui-icon-bus"></span></span> Unidades</a></li>
+                <li><a href="../../admin/conductores/index.html" class=""><span class="icono"><span class="ui-icon ui-icon-user"></span></span> Conductores</a></li>
+                <div class="sidebar-separador"></div>
+                <li><a href="../../admin/comentarios/index.html" class="activo"><span class="icono"><span class="ui-icon ui-icon-comment"></span></span> Comentarios</a></li>
+                <li><a href="../../admin/reportes/index.html" class=""><span class="icono"><span class="ui-icon ui-icon-file"></span></span> Reportes PDF</a></li>
+                <li><a href="../../admin/usuarios/index.html" class=""><span class="icono"><span class="ui-icon ui-icon-users"></span></span> Usuarios</a></li>
+            </ul>
+            <nav class="sidebar-actions" aria-label="Acciones administrativas">
+                <a href="../../index.html"><span class="icono"><span class="ui-icon ui-icon-globe"></span></span> Ver sitio público</a>
+                <a href="../../admin/logout.html" class="sidebar-logout"><span class="icono"><span class="ui-icon ui-icon-logout"></span></span> Cerrar sesión</a>
+            </nav>
+        </aside>
+        <div class="admin-contenido">
+            <div class="admin-topbar">
+                <div class="admin-topbar-title">
+                    <button class="sidebar-toggle" onclick="toggleSidebar()" aria-label="Abrir menú"><span class="ui-icon ui-icon-menu"></span></button>
+                    <h1>Administrar Comentarios</h1>
+                </div>
+                <div class="usuario-info"><span class="ui-icon ui-icon-user"></span><span>Administrador Demo</span></div>
+            </div>
+            <div class="admin-body">
+                <span class="wireframe-badge">Wireframe estático · navegación por href</span>
+
+<div class="panel">
+    <div class="panel-header">
+        <div><h2><span class="ui-icon ui-icon-comment"></span> Administración de Comentarios</h2><p class="panel-subtexto">Aprobar, rechazar o eliminar comentarios en versión wireframe.</p></div>
+        <div class="filtros"><select><option>-- Todos los comentarios --</option><option>Pendientes</option><option>Aprobados</option><option>Rechazados</option></select></div>
+    </div>
+    <div class="resumen-card">Se tienen 3 comentarios registrados</div>
+    <div class="tabla-contenedor">
+        <table class="admin-tabla">
+            <thead><tr><th>ID</th><th>Tipo</th><th>Comentario</th><th>Estado</th><th>Fecha</th><th>Acciones</th></tr></thead>
+            <tbody>
+                <tr><td>1</td><td><span class="tarjeta-badge verde">Rápido</span></td><td>La información fue útil.</td><td><span class="estado estado-aprobado">Aprobado</span></td><td>22/06/2026</td><td class="acciones"><a href="procesar.html" class="btn btn-secundario btn-sm">Aprobar</a><a href="procesar.html" class="btn btn-danger-outline btn-sm">Rechazar</a><a href="procesar.html" class="btn btn-peligro btn-sm"><span class="ui-icon ui-icon-trash"></span></a></td></tr>
+                <tr><td>2</td><td><span class="tarjeta-badge">Abierto</span></td><td>Falta actualizar el horario de la ruta universidad.</td><td><span class="estado estado-pendiente">Pendiente</span></td><td>22/06/2026</td><td class="acciones"><a href="procesar.html" class="btn btn-secundario btn-sm">Aprobar</a><a href="procesar.html" class="btn btn-danger-outline btn-sm">Rechazar</a><a href="procesar.html" class="btn btn-peligro btn-sm"><span class="ui-icon ui-icon-trash"></span></a></td></tr>
+                <tr><td>3</td><td><span class="tarjeta-badge">Abierto</span></td><td>La terminal norte fue fácil de ubicar.</td><td><span class="estado estado-rechazado">Rechazado</span></td><td>21/06/2026</td><td class="acciones"><a href="procesar.html" class="btn btn-secundario btn-sm">Aprobar</a><a href="procesar.html" class="btn btn-danger-outline btn-sm">Rechazar</a><a href="procesar.html" class="btn btn-peligro btn-sm"><span class="ui-icon ui-icon-trash"></span></a></td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+            </div>
+        </div>
+    </div>
+    <script src="../../assets/js/main.js"></script>
+</body>
+</html>
