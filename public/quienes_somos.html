@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiénes somos - Rutea Wireframe</title>
+
+    <link rel="stylesheet" href="../assets/css/wireframe.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-contenedor">
+            <a href="../index.html" class="navbar-logo">
+                <span class="wire-logo" aria-label="Espacio para logo">LOGO</span>
+                <span>Rutea</span>
+            </a>
+            <button class="navbar-toggle" onclick="toggleMenu()" aria-label="Abrir menú"><span class="ui-icon ui-icon-menu" aria-hidden="true"></span></button>
+            <ul class="navbar-menu" id="navbar-menu">
+                <li><a href="../index.html" class="">Inicio</a></li>
+                <li><a href="../public/rutas.html" class="">Rutas</a></li>
+                <li><a href="../public/terminales.html" class="">Terminales</a></li>
+                <li><a href="../public/comentarios.html" class="">Comentarios</a></li>
+                <li><a href="../public/quienes_somos.html" class="activo">Quiénes somos</a></li>
+                <li><a href="../public/login.html" class="btn-login ">Iniciar sesión</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main class="contenido-principal">
+
+<div class="pagina-titulo">
+    <h1>Quiénes somos</h1>
+    <p>Proyecto académico Rutea</p>
+</div>
+<div class="contenedor" style="padding: 30px 20px;">
+    <section class="tarjeta">
+        <h2>Sobre Rutea</h2>
+        <p>Rutea es una plataforma web diseñada para facilitar la consulta de rutas, terminales y recorridos de transporte colectivo.</p>
+        <div class="detalle-grid">
+            <div class="info-box"><strong>Misión</strong>Ofrecer información clara y accesible sobre rutas de colectivos.</div>
+            <div class="info-box"><strong>Visión</strong>Ser una herramienta útil para usuarios que necesitan orientarse rápidamente.</div>
+            <div class="info-box"><strong>Valores</strong>Accesibilidad, confianza, movilidad y claridad visual.</div>
+        </div>
+    </section>
+    <section class="tarjeta" style="margin-top:20px;">
+        <h2>Equipo</h2>
+        <ul class="listado-simple">
+            <li>Edgar Misael Gómez Hernández</li>
+            <li>Erasmo Avisai Nájera Morales</li>
+            <li>Maylin Alicia Molina Sánchez</li>
+            <li>Camila Anahí Molina Lorenzo</li>
+            <li>Karen Sofía Pérez Ríos</li>
+        </ul>
+    </section>
+</div>
+    </main>
+    <footer class="footer">
+        <div class="contenedor">
+            <p><strong>Rutea</strong> · Wireframe HTML puro del sistema de rutas y terminales.</p>
+            <p>Versión estática: sin PHP, sin base de datos y sin validaciones de formularios.</p>
+        </div>
+    </footer>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

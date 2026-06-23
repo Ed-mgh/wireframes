@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de Ruta - Rutea Wireframe</title>
+
+    <link rel="stylesheet" href="../assets/css/wireframe.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-contenedor">
+            <a href="../index.html" class="navbar-logo">
+                <span class="wire-logo" aria-label="Espacio para logo">LOGO</span>
+                <span>Rutea</span>
+            </a>
+            <button class="navbar-toggle" onclick="toggleMenu()" aria-label="Abrir menú"><span class="ui-icon ui-icon-menu" aria-hidden="true"></span></button>
+            <ul class="navbar-menu" id="navbar-menu">
+                <li><a href="../index.html" class="">Inicio</a></li>
+                <li><a href="../public/rutas.html" class="activo">Rutas</a></li>
+                <li><a href="../public/terminales.html" class="">Terminales</a></li>
+                <li><a href="../public/comentarios.html" class="">Comentarios</a></li>
+                <li><a href="../public/quienes_somos.html" class="">Quiénes somos</a></li>
+                <li><a href="../public/login.html" class="btn-login ">Iniciar sesión</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main class="contenido-principal">
+
+<div class="pagina-titulo">
+    <h1><span class="ui-icon ui-icon-route ui-icon-lg"></span> Detalle de Ruta</h1>
+    <p>Vista informativa de una ruta seleccionada</p>
+</div>
+<div class="contenedor" style="padding: 30px 20px;">
+    <div class="tarjeta">
+        <div class="panel-header">
+            <div><h2>Ruta Centro - Mercado</h2><p class="panel-subtexto">Información general para el usuario.</p></div>
+            <span class="estado estado-activo">Activo</span>
+        </div>
+        <div class="detalle-grid">
+            <div class="info-box"><strong>Destino</strong>Mercado Municipal</div>
+            <div class="info-box"><strong>Terminal</strong>Terminal Centro</div>
+            <div class="info-box"><strong>Horario aproximado</strong>06:00 AM - 08:30 PM</div>
+            <div class="info-box"><strong>Tarifa referencial</strong>$15.00 MXN</div>
+        </div>
+        <h3>Recorrido aproximado</h3>
+        <ul class="listado-simple">
+            <li>Parque Central</li>
+            <li>Avenida Central</li>
+            <li>Mercado Municipal</li>
+            <li>Terminal Centro</li>
+        </ul>
+        <div class="placeholder-map">Espacio para mapa o referencia visual del recorrido</div>
+        <div class="grupo-botones" style="margin-top:20px;"><a href="rutas.html" class="btn btn-secundario"><span class="ui-icon ui-icon-arrow-left"></span> Volver a rutas</a><a href="terminales.html" class="btn btn-primario">Ver terminal</a></div>
+    </div>
+</div>
+    </main>
+    <footer class="footer">
+        <div class="contenedor">
+            <p><strong>Rutea</strong> · Wireframe HTML puro del sistema de rutas y terminales.</p>
+            <p>Versión estática: sin PHP, sin base de datos y sin validaciones de formularios.</p>
+        </div>
+    </footer>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

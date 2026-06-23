@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rutas - Rutea Wireframe</title>
+
+    <link rel="stylesheet" href="../assets/css/wireframe.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-contenedor">
+            <a href="../index.html" class="navbar-logo">
+                <span class="wire-logo" aria-label="Espacio para logo">LOGO</span>
+                <span>Rutea</span>
+            </a>
+            <button class="navbar-toggle" onclick="toggleMenu()" aria-label="Abrir menú"><span class="ui-icon ui-icon-menu" aria-hidden="true"></span></button>
+            <ul class="navbar-menu" id="navbar-menu">
+                <li><a href="../index.html" class="">Inicio</a></li>
+                <li><a href="../public/rutas.html" class="activo">Rutas</a></li>
+                <li><a href="../public/terminales.html" class="">Terminales</a></li>
+                <li><a href="../public/comentarios.html" class="">Comentarios</a></li>
+                <li><a href="../public/quienes_somos.html" class="">Quiénes somos</a></li>
+                <li><a href="../public/login.html" class="btn-login ">Iniciar sesión</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main class="contenido-principal">
+
+<div class="pagina-titulo">
+    <h1><span class="ui-icon ui-icon-route ui-icon-lg"></span> Rutas de Colectivos</h1>
+    <p>Consulta las rutas disponibles en Ocosingo, Chiapas</p>
+</div>
+<div class="contenedor" style="padding: 30px 20px;">
+    <div class="buscador-rutas-wrap">
+        <div class="hero-buscador buscador-panel">
+            <div class="buscador-campo"><input type="text" id="buscar-rutas" placeholder="Buscar por destino, terminal o recorrido..."></div>
+            <a href="rutas.html" class="btn btn-primario"><span class="ui-icon ui-icon-search"></span> Buscar</a>
+        </div>
+    </div>
+    <div class="grid grid-2">
+        <div class="tarjeta fade-in">
+            <h3>Ruta Centro - Mercado</h3>
+            <p><strong>Destino:</strong> Mercado Municipal</p>
+            <p><strong>Terminal:</strong> Terminal Centro</p>
+            <p><strong>Recorrido:</strong> Parque Central, Av. Central, Mercado Municipal.</p>
+            <div class="tarjeta-info"><span class="estado estado-activo">Activo</span><span>$15.00</span></div>
+            <div class="grupo-botones"><a href="detalle_ruta.html" class="btn btn-primario btn-sm">Ver detalle</a></div>
+        </div>
+        <div class="tarjeta fade-in">
+            <h3>Ruta Universidad - UT Selva</h3>
+            <p><strong>Destino:</strong> Universidad Tecnológica de la Selva</p>
+            <p><strong>Terminal:</strong> Terminal Norte</p>
+            <p><strong>Recorrido:</strong> Centro, Periférico, zona universitaria.</p>
+            <div class="tarjeta-info"><span class="estado estado-activo">Activo</span><span>$18.00</span></div>
+            <div class="grupo-botones"><a href="detalle_ruta.html" class="btn btn-primario btn-sm">Ver detalle</a></div>
+        </div>
+        <div class="tarjeta fade-in">
+            <h3>Ruta Barrio Norte</h3>
+            <p><strong>Destino:</strong> Colonia Norte</p>
+            <p><strong>Terminal:</strong> Terminal Norte</p>
+            <p><strong>Recorrido:</strong> Mercado, boulevard principal y barrios cercanos.</p>
+            <div class="tarjeta-info"><span class="estado estado-inactivo">Inactivo</span><span>$16.00</span></div>
+            <div class="grupo-botones"><a href="detalle_ruta.html" class="btn btn-secundario btn-sm">Ver detalle</a></div>
+        </div>
+    </div>
+</div>
+    </main>
+    <footer class="footer">
+        <div class="contenedor">
+            <p><strong>Rutea</strong> · Wireframe HTML puro del sistema de rutas y terminales.</p>
+            <p>Versión estática: sin PHP, sin base de datos y sin validaciones de formularios.</p>
+        </div>
+    </footer>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

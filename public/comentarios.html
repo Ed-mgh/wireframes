@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comentarios - Rutea Wireframe</title>
+
+    <link rel="stylesheet" href="../assets/css/wireframe.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-contenedor">
+            <a href="../index.html" class="navbar-logo">
+                <span class="wire-logo" aria-label="Espacio para logo">LOGO</span>
+                <span>Rutea</span>
+            </a>
+            <button class="navbar-toggle" onclick="toggleMenu()" aria-label="Abrir menú"><span class="ui-icon ui-icon-menu" aria-hidden="true"></span></button>
+            <ul class="navbar-menu" id="navbar-menu">
+                <li><a href="../index.html" class="">Inicio</a></li>
+                <li><a href="../public/rutas.html" class="">Rutas</a></li>
+                <li><a href="../public/terminales.html" class="">Terminales</a></li>
+                <li><a href="../public/comentarios.html" class="activo">Comentarios</a></li>
+                <li><a href="../public/quienes_somos.html" class="">Quiénes somos</a></li>
+                <li><a href="../public/login.html" class="btn-login ">Iniciar sesión</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main class="contenido-principal">
+
+<div class="pagina-titulo">
+    <h1><span class="ui-icon ui-icon-comment ui-icon-lg"></span> Comentarios</h1>
+    <p>Comparte tu experiencia y ayuda a mejorar la información</p>
+</div>
+<div class="contenedor" style="padding: 30px 20px;">
+    <div class="grid grid-2" style="margin-bottom: 40px;">
+        <div class="tarjeta">
+            <h3>Comentario Rápido</h3>
+            <p>Selecciona una opción visual. No se guarda información.</p>
+            <div class="campo"><select><option>-- Selecciona una opción --</option><option>La información fue útil</option><option>Falta actualizar horario</option><option>La terminal fue fácil de ubicar</option></select></div>
+            <a href="comentarios.html" class="btn btn-secundario btn-block">Enviar comentario</a>
+        </div>
+        <div class="tarjeta">
+            <h3>Comentario Libre</h3>
+            <p>Área de texto para simular el envío de comentarios.</p>
+            <div class="campo"><textarea placeholder="Escribe tu comentario aquí..."></textarea></div>
+            <a href="comentarios.html" class="btn btn-primario btn-block">Enviar a revisión</a>
+        </div>
+    </div>
+    <div class="seccion-titulo"><h2>Comentarios de Usuarios</h2><p>Opiniones visibles en el prototipo</p><div class="linea-decorativa"></div></div>
+    <div class="comentario-card predefinido"><div class="comentario-tipo">Comentario rápido</div><div class="comentario-texto">La ruta se entiende claramente.</div><div class="comentario-fecha">Junio 2026</div></div>
+    <div class="comentario-card"><div class="comentario-tipo">Comentario libre</div><div class="comentario-texto">Sería útil agregar referencias más visibles para la terminal norte.</div><div class="comentario-fecha">Junio 2026</div></div>
+</div>
+    </main>
+    <footer class="footer">
+        <div class="contenedor">
+            <p><strong>Rutea</strong> · Wireframe HTML puro del sistema de rutas y terminales.</p>
+            <p>Versión estática: sin PHP, sin base de datos y sin validaciones de formularios.</p>
+        </div>
+    </footer>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - Rutea Wireframe</title>
+
+    <link rel="stylesheet" href="../assets/css/wireframe.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-contenedor">
+            <a href="../index.html" class="navbar-logo">
+                <span class="wire-logo" aria-label="Espacio para logo">LOGO</span>
+                <span>Rutea</span>
+            </a>
+            <button class="navbar-toggle" onclick="toggleMenu()" aria-label="Abrir menú"><span class="ui-icon ui-icon-menu" aria-hidden="true"></span></button>
+            <ul class="navbar-menu" id="navbar-menu">
+                <li><a href="../index.html" class="">Inicio</a></li>
+                <li><a href="../public/rutas.html" class="">Rutas</a></li>
+                <li><a href="../public/terminales.html" class="">Terminales</a></li>
+                <li><a href="../public/comentarios.html" class="">Comentarios</a></li>
+                <li><a href="../public/quienes_somos.html" class="">Quiénes somos</a></li>
+                <li><a href="../public/login.html" class="btn-login activo">Iniciar sesión</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main class="contenido-principal">
+
+<div class="login-contenedor">
+    <div class="login-card fade-in">
+        <div class="login-brand"><span class="ui-icon ui-icon-lock ui-icon-lg"></span></div>
+        <h2>Iniciar Sesión</h2>
+        <p class="subtitulo">Acceso al panel administrativo de Rutea</p>
+        <div class="wireframe-note">Formulario visual solamente. El botón entra al panel por medio de un enlace.</div>
+        <div id="form-login">
+            <div class="campo">
+                <label for="usuario">Usuario</label>
+                <div class="login-input"><span class="ui-icon ui-icon-user"></span><input type="text" id="usuario" placeholder="Ingresa tu usuario"></div>
+            </div>
+            <div class="campo">
+                <label for="password">Contraseña</label>
+                <div class="login-input"><span class="ui-icon ui-icon-lock"></span><input type="password" id="password" placeholder="Ingresa tu contraseña"></div>
+            </div>
+            <a href="../admin/rutas/index.html" class="btn btn-primario btn-block">Iniciar Sesión <span class="ui-icon ui-icon-arrow-right"></span></a>
+        </div>
+        <p class="login-volver"><a href="../index.html"><span class="ui-icon ui-icon-arrow-left"></span> Volver al inicio</a></p>
+    </div>
+</div>
+    </main>
+    <footer class="footer">
+        <div class="contenedor">
+            <p><strong>Rutea</strong> · Wireframe HTML puro del sistema de rutas y terminales.</p>
+            <p>Versión estática: sin PHP, sin base de datos y sin validaciones de formularios.</p>
+        </div>
+    </footer>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terminales - Rutea Wireframe</title>
+
+    <link rel="stylesheet" href="../assets/css/wireframe.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-contenedor">
+            <a href="../index.html" class="navbar-logo">
+                <span class="wire-logo" aria-label="Espacio para logo">LOGO</span>
+                <span>Rutea</span>
+            </a>
+            <button class="navbar-toggle" onclick="toggleMenu()" aria-label="Abrir menú"><span class="ui-icon ui-icon-menu" aria-hidden="true"></span></button>
+            <ul class="navbar-menu" id="navbar-menu">
+                <li><a href="../index.html" class="">Inicio</a></li>
+                <li><a href="../public/rutas.html" class="">Rutas</a></li>
+                <li><a href="../public/terminales.html" class="activo">Terminales</a></li>
+                <li><a href="../public/comentarios.html" class="">Comentarios</a></li>
+                <li><a href="../public/quienes_somos.html" class="">Quiénes somos</a></li>
+                <li><a href="../public/login.html" class="btn-login ">Iniciar sesión</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main class="contenido-principal">
+
+<div class="pagina-titulo">
+    <h1><span class="ui-icon ui-icon-terminal ui-icon-lg"></span> Terminales y Puntos de Salida</h1>
+    <p>Puntos de abordaje de colectivos en Ocosingo, Chiapas</p>
+</div>
+<div class="contenedor" style="padding: 30px 20px;">
+    <div class="grid grid-2">
+        <div class="tarjeta fade-in">
+            <h3>Terminal Centro</h3>
+            <p><strong>Referencia:</strong> Cerca del parque central.</p>
+            <p>Principal punto de salida para rutas urbanas.</p>
+            <div class="tarjeta-info"><span class="estado estado-activo">Activo</span></div>
+            <div class="placeholder-map">Mapa / coordenadas de la terminal</div>
+            <div class="grupo-botones" style="margin-top:15px;"><a href="rutas.html" class="btn btn-primario btn-sm"><span class="ui-icon ui-icon-route"></span> Ver rutas</a></div>
+        </div>
+        <div class="tarjeta fade-in">
+            <h3>Terminal Norte</h3>
+            <p><strong>Referencia:</strong> Salida hacia zona universitaria.</p>
+            <p>Terminal para rutas con dirección a colonias y UT Selva.</p>
+            <div class="tarjeta-info"><span class="estado estado-activo">Activo</span></div>
+            <div class="placeholder-map">Mapa / coordenadas de la terminal</div>
+            <div class="grupo-botones" style="margin-top:15px;"><a href="rutas.html" class="btn btn-primario btn-sm"><span class="ui-icon ui-icon-route"></span> Ver rutas</a></div>
+        </div>
+    </div>
+</div>
+    </main>
+    <footer class="footer">
+        <div class="contenedor">
+            <p><strong>Rutea</strong> · Wireframe HTML puro del sistema de rutas y terminales.</p>
+            <p>Versión estática: sin PHP, sin base de datos y sin validaciones de formularios.</p>
+        </div>
+    </footer>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
